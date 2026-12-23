@@ -16,7 +16,7 @@ const baseHtml = await readFile(resolve(dist, 'index.html'), 'utf8');
 
 // Copy SPA entry HTML to 404.html and each route so hard refreshes return HTTP 200 on GitHub Pages
 await writeFile(resolve(dist, '404.html'), baseHtml);
-for (const slug of ['proj0', 'proj1', 'proj2', 'proj3']) {
+for (const slug of ['proj0', 'proj1', 'proj2', 'proj3', 'final-project']) {
   const routeFile = resolve(dist, slug, 'index.html');
   await mkdir(dirname(routeFile), { recursive: true });
   await writeFile(routeFile, baseHtml);

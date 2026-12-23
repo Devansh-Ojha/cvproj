@@ -36,21 +36,34 @@ const projects = [
     description: "Image alignment, perspective warping, mosaics, feature matching, and autostitching.",
     tech: ["Computer Vision", "Image Mosaics"],
     to: "/proj4-part-a"
+  },
+  {
+    eyebrow: "Final Project",
+    title: "Berkeley in ASCII",
+    description: "An interactive UC Berkeley campus walkthrough and Wheeler Hall interior rendered in colored ASCII, with schedule-driven crowds, GOES-18 weather, and a Professor Pokédex.",
+    tech: ["Computer Vision", "LiDAR", "ASCII Rendering", "GOES-18 Weather"],
+    to: "/final-project"
   }
 ];
 
 const CVProjects = () => (
-  <main className="relative min-h-screen max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-    <a href="https://devansh-ojha.github.io/" className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors mb-12">
-      <ArrowLeft size={16} /> Back to portfolio
-    </a>
-    <div className="mb-10">
-      <p className="text-sm font-semibold uppercase tracking-widest text-blue-600 mb-3">Computer Vision</p>
-      <h1 className="text-4xl font-bold text-slate-900 tracking-tight">Computer Vision Projects</h1>
-      <p className="text-slate-600 mt-3 max-w-2xl">Selected experiments and builds in visual understanding.</p>
-    </div>
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-      {projects.map((project) => <ProjectCard key={project.to} {...project} />)}
+  <main className="relative min-h-screen bg-[#f8f8f8] text-slate-800">
+    <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+      <a href="https://devansh-ojha.github.io/" className="inline-flex items-center gap-2 text-sm font-light text-slate-600 hover:text-blue-600 transition-colors mb-10">
+        <ArrowLeft size={16} /> Back to portfolio
+      </a>
+      <header className="mb-10 pb-6 border-b border-slate-200">
+        <p className="text-xs sm:text-sm font-medium uppercase tracking-[0.22em] text-blue-600 mb-4">Computer Vision</p>
+        <h1 className="mt-2 text-[clamp(2.25rem,4vw,4.5rem)] font-light leading-[1.0] tracking-[-0.05em] text-slate-800">
+          Computer Vision Projects
+        </h1>
+        <p className="mt-4 text-slate-600 font-light text-lg max-w-2xl">
+          Selected experiments and builds in visual understanding.
+        </p>
+      </header>
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {projects.map((project) => <ProjectCard key={project.to} {...project} />)}
+      </div>
     </div>
   </main>
 );

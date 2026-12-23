@@ -245,67 +245,81 @@ const CVProjectDetail = () => {
 
   if (projectId === "proj0") {
     return (
-      <main className="relative min-h-screen max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
-        <Link to="/" className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors mb-10">
-          <ArrowLeft size={16} /> Back to Computer Vision projects
-        </Link>
+      <main className="relative min-h-screen bg-[#f8f8f8] text-slate-800">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+          <Link to="/" className="inline-flex items-center gap-2 text-sm font-light text-slate-600 hover:text-blue-600 transition-colors mb-10">
+            <ArrowLeft size={16} /> Back to Computer Vision projects
+          </Link>
 
-        <header className="mb-12">
-          <p className="text-sm font-semibold uppercase tracking-widest text-blue-600 mb-3">Project 0</p>
-          <h1 className="text-4xl sm:text-5xl font-bold text-slate-900 tracking-tight">Becoming Friends with Your Camera</h1>
-          <p className="text-lg text-slate-600 leading-relaxed mt-5 max-w-3xl">
-            An exploration of perspective, focal length, zoom, and the center of projection through three camera exercises.
-          </p>
-        </header>
+          <article className="max-w-5xl">
+            <header className="mb-10 pb-6 border-b border-slate-200">
+              <p className="text-xs sm:text-sm font-medium uppercase tracking-[0.22em] text-blue-600 mb-4">Project 0</p>
+              <h1 className="mt-2 text-[clamp(2.25rem,4vw,4.5rem)] font-light leading-[1.0] tracking-[-0.05em] text-slate-800">
+                Becoming Friends with Your Camera
+              </h1>
+              <p className="mt-4 text-slate-600 font-light text-lg max-w-3xl">
+                An exploration of perspective, focal length, zoom, and the center of projection through three camera exercises.
+              </p>
+            </header>
 
-        <div className="space-y-12">
-          <section className="bg-white/75 backdrop-blur-sm border border-slate-200/60 rounded-xl p-5 sm:p-8 shadow-sm">
-            <p className="text-sm font-semibold uppercase tracking-widest text-blue-600 mb-2">Part 1</p>
-            <h2 className="text-2xl font-bold text-slate-900">Selfie: The Wrong Way vs. The Right Way</h2>
-            <p className="text-slate-600 leading-relaxed mt-4">
-             This is a picture of me. From what I noticed, the first picture looks distored while the other one looks way better. From my understand the reason for this is due the distance of object being super close to my camera lense, but when it is far away it more balanced the image appears more even.
-            </p>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-6">
-              <figure>
-                <img src="/cvproj/img-1783.jpg?v=part1" alt="Close-up selfie portrait" className="w-full rounded-lg" />
-                <figcaption className="text-xs text-slate-500 mt-2">IMG_1783: close-up portrait</figcaption>
-              </figure>
-              <figure>
-                <img src="/cvproj/img-1798.jpg?v=part1" alt="Portrait taken from farther away with zoom" className="w-full rounded-lg" />
-                <figcaption className="text-xs text-slate-500 mt-2">IMG_1798: farther away with zoom</figcaption>
-              </figure>
+            <div className="space-y-12">
+              <section className="py-2">
+                <h2 className="text-[clamp(1.75rem,2.5vw,3rem)] font-light tracking-[-0.04em] leading-[1.1] text-slate-900 mb-6 pb-3 border-b border-slate-200">
+                  Part 1: Selfie — The Wrong Way vs. The Right Way
+                </h2>
+                <p className="text-[clamp(0.95rem,1.2vw,1.1rem)] font-light leading-[1.6] text-slate-600">
+                  This is a picture of me. From what I noticed, the first picture looks distored while the other one looks way better. From my understand the reason for this is due the distance of object being super close to my camera lense, but when it is far away it more balanced the image appears more even.
+                </p>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+                  <figure className="bg-white p-3 rounded-lg border border-slate-200">
+                    <img src="/cvproj/img-1783.jpg?v=part1" alt="Close-up selfie portrait" className="w-full rounded" />
+                    <figcaption className="text-xs text-slate-500 italic mt-2 text-center">IMG_1783: close-up portrait</figcaption>
+                  </figure>
+                  <figure className="bg-white p-3 rounded-lg border border-slate-200">
+                    <img src="/cvproj/img-1798.jpg?v=part1" alt="Portrait taken from farther away with zoom" className="w-full rounded" />
+                    <figcaption className="text-xs text-slate-500 italic mt-2 text-center">IMG_1798: farther away with zoom</figcaption>
+                  </figure>
+                </div>
+              </section>
+
+              <section className="py-2">
+                <h2 className="text-[clamp(1.75rem,2.5vw,3rem)] font-light tracking-[-0.04em] leading-[1.1] text-slate-900 mb-6 pb-3 border-b border-slate-200">
+                  Part 2: Architectural Perspective Compression
+                </h2>
+                <p className="text-[clamp(0.95rem,1.2vw,1.1rem)] font-light leading-[1.6] text-slate-600">
+                  For this part I pictured the building next to the new gateway building right after lecture on tuesday. I noticed when I am closer it was much more detailed and less flat. I believe this is the case due to the noise and camera algorithm smoothing out the photo which makes it look flatter and looses the details. When we are zooming from far it is introducing these noise elements and has to stretch the pixels to make it how we want it to appear and thus more flat.
+                </p>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+                  <figure className="bg-white p-3 rounded-lg border border-slate-200">
+                    <img src="/cvproj/img-1729.jpg" alt="Building photographed from farther away with zoom" className="w-full rounded" />
+                    <figcaption className="text-xs text-slate-500 italic mt-2 text-center">IMG_1729: farther away with zoom</figcaption>
+                  </figure>
+                  <figure className="bg-white p-3 rounded-lg border border-slate-200">
+                    <img src="/cvproj/img-1732.jpg" alt="Building photographed closer without zoom" className="w-full rounded" />
+                    <figcaption className="text-xs text-slate-500 italic mt-2 text-center">IMG_1732: closer without zoom</figcaption>
+                  </figure>
+                </div>
+              </section>
+
+              <section className="py-2">
+                <h2 className="text-[clamp(1.75rem,2.5vw,3rem)] font-light tracking-[-0.04em] leading-[1.1] text-slate-900 mb-6 pb-3 border-b border-slate-200">
+                  Part 3: The Dolly Zoom
+                </h2>
+                <p className="text-[clamp(0.95rem,1.2vw,1.1rem)] font-light leading-[1.6] text-slate-600">
+                  For my dolly zoom I picked this Oat milk bottle, I used around 9 images to get this done, as you can see it appears like dolly zoom. To achieve this I kept the subject in same position and kept moving the camera back and zooming in to keep it the same size and position in the pictures i took. The background appears to move forward and looks like it is changing distance. One thing I noticed is how my gif looses quality looks less sharp.
+                </p>
+                <figure className="w-full max-w-xl mx-auto bg-white p-3 rounded-lg border border-slate-200 mt-6">
+                  <img src="/cvproj/dolly-zoom.gif" alt="Dolly zoom animation of an oat carton" className="w-full rounded" />
+                  <figcaption className="text-xs text-slate-500 italic mt-2 text-center">Dolly zoom sequence (oat milk bottle)</figcaption>
+                </figure>
+              </section>
             </div>
-          </section>
 
-          <section className="bg-white/75 backdrop-blur-sm border border-slate-200/60 rounded-xl p-5 sm:p-8 shadow-sm">
-            <p className="text-sm font-semibold uppercase tracking-widest text-blue-600 mb-2">Part 2</p>
-            <h2 className="text-2xl font-bold text-slate-900">Architectural Perspective Compression</h2>
-            <p className="text-slate-600 leading-relaxed mt-4">
-              For this part I pictured the building next to the new gateway building right after lecture on tuesday. I noticed when I am closer it was much more detailed and less flat. I believe this is the case due to the noise and camera algorithm smoothing out the photo which makes it look flatter and looses the details. When we are zooming from far it is introducing these noise elements and has to stretch the pixels to make it how we want it to appear and thus more flat.
-            </p>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-6">
-              <figure>
-                <img src="/cvproj/img-1729.jpg" alt="Building photographed from farther away with zoom" className="w-full rounded-lg" />
-                <figcaption className="text-xs text-slate-500 mt-2">IMG_1729: farther away with zoom</figcaption>
-              </figure>
-              <figure>
-                <img src="/cvproj/img-1732.jpg" alt="Building photographed closer without zoom" className="w-full rounded-lg" />
-                <figcaption className="text-xs text-slate-500 mt-2">IMG_1732: closer without zoom</figcaption>
-              </figure>
+            <div className="mt-10 pt-5 border-t border-slate-200 text-sm font-light text-slate-500">
+              <span className="font-medium text-slate-700">Tools:</span> Smartphone camera, zoom, still-image sequence, animated GIF
             </div>
-          </section>
-
-          <section className="bg-white/75 backdrop-blur-sm border border-slate-200/60 rounded-xl p-5 sm:p-8 shadow-sm">
-            <p className="text-sm font-semibold uppercase tracking-widest text-blue-600 mb-2">Part 3</p>
-            <h2 className="text-2xl font-bold text-slate-900">The Dolly Zoom</h2>
-            <p className="text-slate-600 leading-relaxed mt-4">
-              For my dolly zoom I picked this Oat milk bottle, I used around 9 images to get this done, as you can see it appears like dolly zoom. To achieve this I kept the subject in same position and kept moving the camera back and zooming in to keep it the same size and position in the pictures i took.  The background appears to move forward and looks like it is changing distance. One thing I noticed is how my gif looses quality looks less sharp.
-            </p>
-            <img src="/cvproj/dolly-zoom.gif" alt="Dolly zoom animation of an oat carton" className="w-full max-w-xl mx-auto rounded-lg mt-6" />
-          </section>
+          </article>
         </div>
-
-        <div className="mt-10 pt-5 border-t border-slate-200 text-sm text-slate-500"><span className="font-semibold text-slate-700">Tools:</span> Smartphone camera, zoom, still-image sequence, animated GIF</div>
       </main>
     );
   }
@@ -331,19 +345,19 @@ const CVProjectDetail = () => {
       { title: "Mosaic 3 · Unit 3 courtyard", sources: [["interior-1.webp", "Unit 3 courtyard source photograph, view 1", "Source 1"], ["interior-2.webp", "Unit 3 courtyard source photograph, view 2", "Source 2"]], result: ["mosaic-interior.webp", "Blended mosaic of the Unit 3 courtyard at night"] }
     ];
     return (
-      <main id="project4-top" className="project4-page relative min-h-screen">
-        <div className="mx-auto max-w-4xl px-4 py-8 sm:px-6 sm:py-12">
+      <main id="project4-top" className="project4-page relative min-h-screen bg-[#f8f8f8] text-slate-800">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
           <Link to="/" className="inline-flex items-center gap-2 text-sm font-light text-slate-600 hover:text-blue-600 transition-colors mb-10">
             <ArrowLeft size={16} /> Back to Computer Vision projects
           </Link>
 
-          <article className="max-w-none">
+          <article className="max-w-5xl">
             <header className="mb-10 pb-6 border-b border-slate-200">
               <p className="text-xs sm:text-sm font-medium uppercase tracking-[0.22em] text-blue-600 mb-4">Project 4 · Parts A & B</p>
-              <h1 className="mt-2 text-[clamp(2.25rem,4vw,5rem)] font-light leading-[0.92] tracking-[-0.06em] text-slate-800">
+              <h1 className="mt-2 text-[clamp(2.25rem,4vw,4.5rem)] font-light leading-[1.0] tracking-[-0.05em] text-slate-800">
                 Image Warping and Mosaicing
               </h1>
-              <p className="mt-5 max-w-3xl text-[clamp(0.98rem,1.2vw,1.1rem)] font-light leading-[1.7] text-slate-600">
+              <p className="mt-4 text-slate-600 font-light text-lg max-w-3xl">
                 I estimate projective transforms from image correspondences, rectify planar scenes, and combine overlapping photographs into panoramas.
               </p>
             </header>
@@ -756,7 +770,7 @@ const CVProjectDetail = () => {
           <article className="max-w-5xl">
             <header className="mb-10 pb-6 border-b border-slate-200">
               <p className="text-xs sm:text-sm font-medium uppercase tracking-[0.22em] text-blue-600 mb-4">Project 1</p>
-              <h1 className="mt-2 text-[clamp(2.25rem,4vw,5rem)] font-light leading-[0.92] tracking-[-0.06em] text-slate-800">
+              <h1 className="mt-2 text-[clamp(2.25rem,4vw,4.5rem)] font-light leading-[1.0] tracking-[-0.05em] text-slate-800">
                 Images of the Russian Empire: Colorizing the Prokudin-Gorskii Photo Collection
               </h1>
             </header>

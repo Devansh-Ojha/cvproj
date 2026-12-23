@@ -87,21 +87,21 @@ h6 {
   background-color: #2563eb;
 }
 
-/* Project 4A presentation */
+/* Project 4 presentation (unified with Projects 0–3 light editorial layout) */
 .project4-page {
-  --p4-bg: #f5f7fa;
+  --p4-bg: #f8f8f8;
   --p4-surface: #ffffff;
-  --p4-raised: #f1f4f8;
-  --p4-text: #17212d;
-  --p4-muted: #536174;
-  --p4-border: #dce3eb;
-  --p4-accent: #245db1;
-  --p4-code-bg: #111827;
-  --p4-code-text: #edf2f7;
+  --p4-raised: #f8fafc;
+  --p4-text: #1e293b;
+  --p4-muted: #475569;
+  --p4-border: #e2e8f0;
+  --p4-accent: #2563eb;
+  --p4-code-bg: #0f172a;
+  --p4-code-text: #f1f5f9;
   min-height: 100vh;
   background: var(--p4-bg);
   color: var(--p4-text);
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: 'Inter', sans-serif;
   line-height: 1.65;
 }
 
@@ -115,7 +115,7 @@ h6 {
 .project4-page button,
 .project4-page th,
 .project4-page td {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: 'Inter', sans-serif;
 }
 
 .project4-page code,
@@ -124,9 +124,12 @@ h6 {
 }
 
 .project4-page .project4-section {
-  background: var(--p4-surface);
-  border-color: var(--p4-border);
-  box-shadow: 0 5px 20px rgb(20 35 55 / 4%);
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--p4-border);
+  border-radius: 0;
+  box-shadow: none;
+  padding: 2rem 0 0;
 }
 
 .project4-page .project4-subsection {
@@ -393,24 +396,6 @@ h6 {
   color: var(--p4-muted);
   font-size: 0.75rem;
   font-weight: 600;
-}
-
-@media (prefers-color-scheme: dark) {
-  .project4-page {
-    --p4-bg: #10151c;
-    --p4-surface: #171e27;
-    --p4-raised: #202a36;
-    --p4-text: #e8edf4;
-    --p4-muted: #b0bdcc;
-    --p4-border: #344252;
-    --p4-accent: #91baff;
-    --p4-code-bg: #0b1017;
-    --p4-code-text: #e8edf4;
-  }
-
-  .project4-page .shadow-sm {
-    box-shadow: 0 5px 20px rgb(0 0 0 / 18%);
-  }
 }
 
 @media (max-width: 699px) {
